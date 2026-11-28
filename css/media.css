@@ -1,0 +1,250 @@
+@media screen and (min-width: 1024px) {
+    .site-container {
+        width: 80%;
+        padding-top: 0;
+    }
+
+    .site-collapse,
+    .site-collapse.show {
+        position: static !important;
+        flex-basis: auto !important;
+        width: auto !important;
+    }
+
+    .site-nav {
+        width: auto !important;
+    }
+
+    .site-nav .nav-item {
+        width: auto !important;
+    }
+
+    .site-link {
+        border-radius: 0 !important;
+    }
+
+    .site-link:hover,
+    .site-link:focus {
+        background: var(--color-transparent) !important;
+    }
+
+    .site-link::after {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        content: "";
+        background: linear-gradient(90deg, var(--color-violet-600), var(--color-violet-500));
+        transition: width 0.3s ease;
+    }
+
+    .site-link:hover::after,
+    .site-link:focus::after,
+    .site-link.active-link::after {
+        width: 100%;
+    }
+
+    .site-mega.dropdown-menu,
+    .site-mega.dropdown-menu[data-bs-popper] {
+        position: fixed !important;
+        top: 80px !important;
+        right: auto !important;
+        left: 50%;
+        display: none;
+        width: 1280px;
+        max-width: none;
+        height: auto;
+        overflow: visible !important;
+        background: var(--color-white) !important;
+        border-radius: 8px !important;
+        box-shadow: 0 10px 40px var(--color-black-10) !important;
+        transform: translateX(-50%) scale(0.8);
+        transform-origin: top center;
+    }
+
+    .site-mega.dropdown-menu.show,
+    .site-dropdown:hover > .site-mega,
+    .site-dropdown:focus-within > .site-mega {
+        display: block;
+    }
+
+    .mega-grid {
+        gap: 2rem;
+    }
+
+    .mega-grid > [class*="col-"] {
+        flex: 1 1 0;
+        width: auto;
+    }
+
+    .mega-column {
+        background: var(--color-transparent);
+    }
+
+    .mega-title {
+        margin-bottom: 16px;
+        font-size: 18px;
+        font-weight: 600 !important;
+    }
+
+    .mega-feature {
+        padding: 12px !important;
+    }
+
+    .mega-feature:hover,
+    .mega-feature:focus {
+        background: var(--color-gray-50);
+    }
+
+    .mega-thumb {
+        flex-basis: 64px;
+        width: 64px;
+        height: 64px;
+    }
+
+    .mega-feature-meta {
+        font-size: 14px;
+    }
+
+    .mega-list li + li {
+        margin-top: 12px;
+    }
+
+    .mega-list-link {
+        font-size: 14px;
+    }
+
+    .mega-type-icon {
+        margin-right: 12px !important;
+        font-size: 17px !important;
+    }
+
+    .mega-location-name {
+        font-size: 18px;
+    }
+
+    .mega-location-meta {
+        font-size: 14px;
+    }
+
+    .mega-resource {
+        padding: 20px !important;
+    }
+
+    .resource-icon {
+        flex-basis: 40px;
+        width: 40px;
+        height: 40px;
+        margin-right: 12px;
+        font-size: 17px !important;
+    }
+
+    .mega-resource-name {
+        font-size: 18px;
+    }
+
+    .mega-resource-text {
+        font-size: 14px;
+    }
+
+    .mega-resource-more {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 80px) !important;
+    }
+
+    .hero-title {
+        font-size: 60px;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .site-mega.dropdown-menu,
+    .site-mega.dropdown-menu[data-bs-popper] {
+        transform: translateX(-50%);
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .premium-eyebrow-line,
+    .offer-eyebrow-line,
+    .stories-eyebrow-line,
+    .help-eyebrow-line,
+    .contact-eyebrow-line {
+        width: 64px;
+    }
+
+    .premium-title,
+    .offer-title,
+    .stories-title,
+    .help-title,
+    .contact-title {
+        font-size: 36px;
+    }
+
+    .stories-text {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .stories-card {
+        min-height: 300px;
+        padding: 24px;
+    }
+
+    .stories-quote {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .stories-indicators {
+        margin-top: 24px;
+    }
+
+    .stories-control-prev {
+        left: 16px;
+    }
+
+    .stories-control-next {
+        right: 16px;
+    }
+
+    .contact-title {
+        line-height: 1.2;
+    }
+
+    .contact-text {
+        line-height: 32.5px;
+    }
+
+    .contact-info-card,
+    .contact-social-card,
+    .contact-form-card {
+        padding: 40px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .premium-title,
+    .offer-title,
+    .stories-title,
+    .help-title,
+    .contact-title {
+        font-size: 48px;
+    }
+
+    .premium-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .offer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-title {
+        line-height: 1;
+    }
+}
